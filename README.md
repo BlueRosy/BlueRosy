@@ -1,11 +1,13 @@
-[![MasterHead](pink-tree-resize.gif)](https://BlueRosy.io)
+[![MasterHead](pink-tree-resize.gif)](https://www.yanqingliu.com)
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&color=black&lines=Hi+There!+👋;+I'm+Yanqing+Liu!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&color=black&lines=Hi+There!+👋;+I'm+Yanqing+(Rose)+Liu!;" />
 </h1>
-<h3 align="center">I am a driven and globally-minded computer science student from China, with a deep passion for leveraging technology to improve human well-being. </h3>
-<p align="center" style="color🩷" color="pink">
-  After earning my first master’s degree in Applied Analytics from Columbia University, I am currently pursuing a second master’s in Information Technology at UNSW Sydney. My research interests lie at the intersection of human-computer interaction, mental health, and digital well-being. Specifically, I am fascinated by how innovative technologies can understand and support people’s inner emotional states, foster healthier daily habits, and enhance overall life satisfaction and productivity.
-    With a strong foundation in analytics and system design, I am eager to explore how empathetic and intelligent interfaces can transform the way we live, work, and connect. I aspire to contribute meaningful research that not only advances scientific understanding, but also creates tangible, positive impacts on mental health and human flourishing.
+<h3 align="center">Research Fellow at Duke Kunshan University · HCI, affective computing, and digital mental health</h3>
+<p align="center">
+  I am a Research Fellow in the Hybrid Interactive Intelligence (HII) Lab at Duke Kunshan University. My research lies at the intersection of human-computer interaction, affective computing, and digital mental health. I study how behavioral and conversational traces, complemented by physiological measures, can help AI systems understand people's momentary cognitive and emotional states, and how these systems can adapt their support while letting people question and shape how they are understood. My primary focus is everyday mental health support, with related applications in learning, work, and decision-making.
+</p>
+<p align="center">
+  Methodologically, I combine quantitative and computational approaches, including behavioral-log analysis, NLP, topic and predictive modeling and longitudinal analysis, with qualitative thematic analysis, and I build the web platforms my studies run on. I hold an M.S. in Applied Analytics from Columbia University and a Graduate Certificate in Information Technology from UNSW (exit award from the Master of IT). I am applying to PhD programs in HCI and related fields for Fall 2027.
 </p>
 <div align="center">
     <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" width="25" height="25"/>
@@ -37,21 +39,21 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bluerosy&label=Profile%20views&color=0e75b6&style=flat" alt="bluerosy" /> </p>
 
-- ✊🏻 Goal for this semester: **internet network, algorithm and coding, interactive design & HCI, research on HCI concerning mental health**
+- 🎯 Current focus: **everyday mental health support, sensing users' momentary states, and adaptive reflective systems**
 
-- 🌱 Finished learning **MIT6: The Missing Semester of Your CS Education**
+- 🧑‍🔬 Research: **Mindful Scroll**, physiological sensing for adaptive learning, CoSim supporter training, misinformation experiments
 
-- 👨‍💻 All of my projects are available at [https://github.com/BlueRosy/Meal-Right](https://github.com/BlueRosy/Meal-Right)
+- 🌐 Personal site: [yanqingliu.com](https://www.yanqingliu.com)
 
-- 💬 Ask me about **Python, HTML, CSS, GIT**
+- 💬 Ask me about **HCI · behavioral logs · NLP · React research platforms · mixed methods**
 
-- 📫 How to reach me **yl4626@columbia.edu**
+- 📫 Reach me at **yanqing.liu2@dukekunshan.edu.cn**
 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/BBRoseRosy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="BBRoseRosy" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/yanqing-liu-4b6276215/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="yanqing liu" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/yanqing-liu-rose/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="yanqing liu" height="30" width="40" /></a>
 <a href="https://www.kaggle.com/bblueblue" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="bblue&blue" height="30" width="40" /></a>
 <a href="https://dribbble.com/HoperDesigner" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="hoperdesigner" height="30" width="40" /></a>
 <a href="https://www.behance.net/yanqingliu1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="yanqing liu" height="30" width="40" /></a>
