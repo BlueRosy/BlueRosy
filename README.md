@@ -55,12 +55,10 @@
 <a href="https://twitter.com/BBRoseRosy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="BBRoseRosy" height="30" width="40" /></a>
 <a href="https://www.linkedin.com/in/yanqing-liu-rose/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="yanqing liu" height="30" width="40" /></a>
 <a href="https://www.kaggle.com/bblueblue" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="bblue&blue" height="30" width="40" /></a>
-<a href="https://dribbble.com/HoperDesigner" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="hoperdesigner" height="30" width="40" /></a>
 <a href="https://www.behance.net/yanqingliu1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="yanqing liu" height="30" width="40" /></a>
 <a href="https://medium.com/@yl4626" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="bluerose" height="30" width="40" /></a>
 <a href="https://www.youtube.com/@yanqingliu361" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" alt="yanqing liu" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/yl4626" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="yanqing liu" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/bluerosy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="bluerosy" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -74,13 +72,9 @@
 </p>
 
 ### 🔥 Contribution streak
+<!-- Live BlueRosy public contribution data from streak-stats.demolab.com -->
 <p>
   <img src="https://streak-stats.demolab.com/?user=BlueRosy&theme=default&hide_border=false&date_format=M%20j%5B%2C%20Y%5D" alt="BlueRosy contribution streak" />
-</p>
-
-### 🔝 Top contributed repos
-<p>
-  <img src="https://github-contributor-stats.vercel.app/api?username=BlueRosy&limit=5&theme=github&combine_all_yearly_contributions=true" alt="BlueRosy top contributed repositories" />
 </p>
 
 
