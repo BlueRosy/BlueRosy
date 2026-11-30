@@ -1,6 +1,6 @@
 [![MasterHead](pink-tree-resize.gif)](https://www.yanqingliu.com)
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&color=black&lines=Hi+There!+👋;+I'm+Yanqing+(Rose)+Liu!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=520&height=70&duration=4000&color=E85A8C&lines=Hi+There!+👋;+I'm+Yanqing+(Rose)+Liu!;" />
 </h1>
 <h3 align="center">Research Fellow at Duke Kunshan University · HCI, affective computing, and digital mental health</h3>
 <p align="center">
